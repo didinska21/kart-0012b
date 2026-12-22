@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SLIPHEAT KARTS — drafting charges your boost but cooks your tires until grip dies</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #14101f; height: 100%; overflow: hidden; }
+  body { display: flex; align-items: center; justify-content: center; font-family: system-ui, sans-serif; }
+  #wrap { position: relative; }
+  canvas { display: block; width: min(100vw, 177.78vh); height: auto; border-radius: 10px;
+           box-shadow: 0 18px 60px rgba(0,0,0,.6); background: #2a1e2e; }
+  #hint { position: absolute; left: 0; right: 0; bottom: -30px; text-align: center;
+          color: #9d94c4; font-size: 14px; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720"></canvas>
+  <div id="hint">SLIPHEAT KARTS · ↑ drive · ←→ steer · SHIFT drift · E item · draft to charge, peel out before your tires cook</div>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
