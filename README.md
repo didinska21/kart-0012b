@@ -54,3 +54,11 @@ to cool off, and you can watch their tires glow when they stay too long.
 - `main.ts` — hand-in program: copies `game/` + `screenshots/` to the output
   and writes `dossier.json` with the vendored kit library.
 - `screenshots/` — cover grid launch, cooked tires, item action, podium.
+
+## Race notes
+
+Drafting is a bargain with a price: the slipstream fills CHARGE fast, but
+the dirty air behind a rival pushes HEAT up until the tires cook and grip
+dies mid-corner. Break into clean air or cross a blue cooling strip to shed
+heat, spend the charge on the straight, and the same physics punishes every
+rival who camps in your wake.
